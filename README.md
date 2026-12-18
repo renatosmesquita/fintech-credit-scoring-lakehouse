@@ -81,4 +81,4 @@ Propensao-de-credito-Corban-Hitech/
 
 ## Autor
 
-**Renato da Silva Mesquita** — Engenheiro de Dados / Arquiteto de Dados
+**Renato da Silva Mesquita** — Especialista em BI | Engenheiro de Dados | Arquiteto de Dados
